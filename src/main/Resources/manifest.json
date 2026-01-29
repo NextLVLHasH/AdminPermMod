@@ -1,0 +1,13 @@
+{
+    "Group": "com.YOURNAME",
+    "Name": "AdminPermMod",
+    "Version": "1.0",
+    "Description": "A Permmods for Admins only and users with specific permission nodes.",
+    "Authors": [
+        {
+            "Name": "YOURNAME"
+        }
+    ],
+    "Main": "com.YOURNAME.AdminPermMod.AdminPermMod",
+    "IncludesAssetPack": true
+}
